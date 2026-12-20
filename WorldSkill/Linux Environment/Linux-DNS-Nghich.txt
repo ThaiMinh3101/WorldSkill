@@ -1,0 +1,6 @@
+$TTL 86400
+@ IN SOA srv1.caothang.edu.vn. root.caothang.edu.vn. 2024010101 3600 1800 604800 86400
+@ IN NS srv1.caothang.edu.vn.
+
+2 IN PTR srv1.caothang.edu.vn.
+3 IN PTR srv2.caothang.edu.vn.
